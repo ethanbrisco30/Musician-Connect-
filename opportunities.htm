@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover music opportunities for musicians and music groups with Musician Connect.">
+  <title>Opportunities | Musician Connect</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="w3-bar site-nav w3-padding">
+    <a class="brand w3-bar-item w3-button" href="index.htm" aria-label="Musician Connect home">
+      <img src="images/musician-connect-logo-transparent.png" alt="" class="brand-logo">
+      <span class="brand-name">Musician <span>Connect</span></span>
+    </a>
+
+    <nav class="desktop-nav w3-right" aria-label="Main navigation">
+      <a class="w3-bar-item w3-button nav-link" href="index.htm">Home</a>
+      <a class="w3-bar-item w3-button nav-link" href="find-musicians.htm">Find Musicians</a>
+      <a class="w3-bar-item w3-button nav-link current-page" href="opportunities.htm" aria-current="page">Opportunities</a>
+      <a class="w3-bar-item w3-button nav-link" href="about.htm">About</a>
+      <a class="w3-bar-item w3-button nav-link" href="contact.htm">Contact</a>
+      <a class="w3-bar-item w3-button sign-in-button" href="sign-in.htm">Sign In</a>
+    </nav>
+
+    <button class="mobile-menu-button w3-button w3-right" type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-navigation"
+            onclick="toggleMobileMenu()">☰</button>
+  </div>
+
+  <nav id="mobile-navigation" class="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.htm">Home</a>
+    <a href="find-musicians.htm">Find Musicians</a>
+    <a href="opportunities.htm" aria-current="page">Opportunities</a>
+    <a href="about.htm">About</a>
+    <a href="contact.htm">Contact</a>
+    <a href="sign-in.htm">Sign In</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-header">
+    <div class="w3-container">
+      <p class="page-eyebrow">MUSIC OPPORTUNITIES</p>
+      <h1>Find Your Next Opportunity</h1>
+      <p>Discover churches, musicians, and music groups looking for people to join their next project.</p>
+    </div>
+  </section>
+
+  <section class="opportunities-page">
+    <div class="w3-container opportunities-container">
+
+      <section class="opportunity-table-section">
+        <div class="table-heading">
+          <h2>Available Opportunities</h2>
+          <p>Current music opportunities in the community</p>
+        </div>
+
+        <div class="w3-responsive">
+          <table class="w3-table-all opportunity-table">
+            <thead>
+              <tr>
+                <th>Church</th>
+                <th>Instrument Needed</th>
+                <th>Location</th>
+                <th>Opportunity</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Bethany Baptist Church</td>
+                <td>Keys</td>
+                <td>Clark's Hill, SC</td>
+                <td>Church Musician</td>
+                <td><span class="open-status">Open</span></td>
+              </tr>
+
+              <tr>
+                <td>Laura Grove Baptist Church</td>
+                <td>Drums</td>
+                <td>Clark's Hill, SC</td>
+                <td>Church Musician</td>
+                <td><span class="open-status">Open</span></td>
+              </tr>
+
+              <tr>
+                <td>Kingdom Life</td>
+                <td>Bass</td>
+                <td>Macon, GA</td>
+                <td>Church Musician</td>
+                <td><span class="open-status">Open</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="w3-container w3-padding-32">
+    <div class="w3-row-padding">
+
+      <div class="w3-half footer-brand-column">
+        <div class="footer-brand">
+          <img src="images/musician-connect-logo-transparent.png" alt="" class="footer-logo">
+          <span>Musician Connect</span>
+        </div>
+
+        <p class="footer-slogan">Connect Through Music. Grow Through Community.</p>
+        <p class="footer-description">
+          Bringing musicians together to discover opportunities, collaborate, and grow.
+        </p>
+      </div>
+
+      <div class="w3-quarter">
+        <h2 class="footer-heading">Quick Links</h2>
+        <ul class="footer-links">
+          <li><a href="index.htm">Home</a></li>
+          <li><a href="find-musicians.htm">Find Musicians</a></li>
+          <li><a href="opportunities.htm">Opportunities</a></li>
+          <li><a href="about.htm">About Us</a></li>
+        </ul>
+      </div>
+
+      <div class="w3-quarter">
+        <h2 class="footer-heading">Connect</h2>
+        <ul class="footer-links">
+          <li><a href="contact.htm">Contact Us</a></li>
+          <li><a href="sign-in.htm">Sign In</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Musician Connect. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleMobileMenu() {
+  const menu = document.getElementById("mobile-navigation");
+  const button = document.querySelector(".mobile-menu-button");
+  const isOpen = menu.classList.toggle("mobile-nav-open");
+
+  button.setAttribute("aria-expanded", String(isOpen));
+  button.setAttribute(
+    "aria-label",
+    isOpen ? "Close navigation menu" : "Open navigation menu"
+  );
+}
+</script>
+
+</body>
+</html>

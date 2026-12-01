@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find musicians, connect with new people, and grow your music community with Musician Connect.">
+  <title>Find Musicians | Musician Connect</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="w3-bar site-nav w3-padding">
+    <a class="brand w3-bar-item w3-button" href="index.htm" aria-label="Musician Connect home">
+      <img src="images/musician-connect-logo-transparent.png" alt="" class="brand-logo">
+      <span class="brand-name">Musician <span>Connect</span></span>
+    </a>
+
+    <nav class="desktop-nav w3-right" aria-label="Main navigation">
+      <a class="w3-bar-item w3-button nav-link" href="index.htm">Home</a>
+      <a class="w3-bar-item w3-button nav-link current-page" href="find-musicians.htm" aria-current="page">Find Musicians</a>
+      <a class="w3-bar-item w3-button nav-link" href="opportunities.htm">Opportunities</a>
+      <a class="w3-bar-item w3-button nav-link" href="about.htm">About</a>
+      <a class="w3-bar-item w3-button nav-link" href="contact.htm">Contact</a>
+      <a class="w3-bar-item w3-button sign-in-button" href="sign-in.htm">Sign In</a>
+    </nav>
+
+    <button class="mobile-menu-button w3-button w3-right" type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-navigation"
+            onclick="toggleMobileMenu()">☰</button>
+  </div>
+
+  <nav id="mobile-navigation" class="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.htm">Home</a>
+    <a href="find-musicians.htm" aria-current="page">Find Musicians</a>
+    <a href="opportunities.htm">Opportunities</a>
+    <a href="about.htm">About</a>
+    <a href="contact.htm">Contact</a>
+    <a href="sign-in.htm">Sign In</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-header">
+    <div class="w3-container">
+      <p class="page-eyebrow">MUSICIAN COMMUNITY</p>
+      <h1>Find Musicians</h1>
+      <p>Discover musicians, connect with new people, and grow your music community.</p>
+    </div>
+  </section>
+
+  <section class="find-musicians-page">
+    <div class="w3-container musician-container">
+
+      <div class="musician-search-box">
+        <h2>Find people you know</h2>
+        <p>Search for musicians by name or instrument.</p>
+
+        <div class="w3-row-padding">
+          <div class="w3-col m8 s12">
+            <label for="search">Search musicians</label>
+            <input class="w3-input search-field" type="text" id="search" placeholder="Search by name...">
+          </div>
+
+          <div class="w3-col m4 s12">
+            <label for="instrument">Instrument</label>
+            <select class="w3-select search-field" id="instrument">
+              <option value="">All Instruments</option>
+              <option value="Drums">Drums</option>
+              <option value="Bass">Bass</option>
+              <option value="Keys">Keys</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="musician-results-heading">
+        <h2>Musicians</h2>
+        <p>People in the Musician Connect community</p>
+      </div>
+
+      <div class="w3-row-padding musician-results">
+
+        <div class="w3-col l6 m6 s12">
+          <div class="musician-profile-card">
+
+            <div class="profile-photo-area">
+              <img src="images/unclebass.jpg" alt="Clarence Middleton profile picture" class="profile-photo">
+            </div>
+
+            <div class="profile-information">
+              <div class="profile-name-section">
+                <div>
+                  <h3>Clarence Middleton</h3>
+                  <p class="profile-type">Jack of All Trades · Augusta, GA</p>
+                </div>
+                <span class="online-status">Available</span>
+              </div>
+
+              <p class="profile-bio">
+                Mainly Bass and Keys but can play drums if needed. Looking to collaborate.
+              </p>
+
+              <div class="profile-instruments">
+                <span class="instrument">Bass</span>
+                <span class="instrument">Keys</span>
+                <span class="instrument">Drums</span>
+              </div>
+
+              <div class="profile-bottom">
+                <div class="mutual-connections">
+                  <div class="connection-circle">MC</div>
+                  <span>5/5 stars</span>
+                </div>
+                <a href="#" class="connect-button">Connect</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="w3-col l6 m6 s12">
+          <div class="musician-profile-card">
+
+            <div class="profile-photo-area">
+              <img src="images/ethandrums.JPG" alt="Ethan Brisco profile picture" class="profile-photo">
+            </div>
+
+            <div class="profile-information">
+              <div class="profile-name-section">
+                <div>
+                  <h3>Ethan Brisco</h3>
+                  <p class="profile-type">Drummer · Augusta, GA</p>
+                </div>
+                <span class="online-status">Available</span>
+              </div>
+
+              <p class="profile-bio">
+                Drummer looking to connect with other musicians, collaborate on music, and meet people in the music community.
+              </p>
+
+              <div class="profile-instruments">
+                <span class="instrument">Drums</span>
+              </div>
+
+              <div class="profile-bottom">
+                <div class="mutual-connections">
+                  <div class="connection-circle">MC</div>
+                  <span>4/5 stars</span>
+                </div>
+                <a href="#" class="connect-button">Connect</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="w3-container w3-padding-32">
+    <div class="w3-row-padding">
+
+      <div class="w3-half footer-brand-column">
+        <div class="footer-brand">
+          <img src="images/musician-connect-logo-transparent.png" alt="" class="footer-logo">
+          <span>Musician Connect</span>
+        </div>
+        <p class="footer-slogan">Connect Through Music. Grow Through Community.</p>
+        <p class="footer-description">
+          Bringing musicians together to discover opportunities, collaborate, and grow.
+        </p>
+      </div>
+
+      <div class="w3-quarter">
+        <h2 class="footer-heading">Quick Links</h2>
+        <ul class="footer-links">
+          <li><a href="index.htm">Home</a></li>
+          <li><a href="find-musicians.htm">Find Musicians</a></li>
+          <li><a href="opportunities.htm">Opportunities</a></li>
+          <li><a href="about.htm">About Us</a></li>
+        </ul>
+      </div>
+
+      <div class="w3-quarter">
+        <h2 class="footer-heading">Connect</h2>
+        <ul class="footer-links">
+          <li><a href="contact.htm">Contact Us</a></li>
+          <li><a href="sign-in.htm">Sign In</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Musician Connect. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+function searchMusicians() {
+  let search = document.getElementById("search").value.toLowerCase();
+  let instrument = document.getElementById("instrument").value.toLowerCase();
+  let cards = document.querySelectorAll(".musician-profile-card");
+
+  cards.forEach(function(card) {
+    let name = card.querySelector("h3").textContent.toLowerCase();
+    let instruments = card.querySelector(".profile-instruments").textContent.toLowerCase();
+
+    let nameMatch = name.includes(search);
+    let instrumentMatch = instrument === "" || instruments.includes(instrument);
+
+    if (nameMatch && instrumentMatch) {
+      card.parentElement.style.display = "";
+    } else {
+      card.parentElement.style.display = "none";
+    }
+  });
+}
+
+document.getElementById("search").addEventListener("input", searchMusicians);
+document.getElementById("instrument").addEventListener("change", searchMusicians);
+
+function toggleMobileMenu() {
+  const menu = document.getElementById("mobile-navigation");
+  const button = document.querySelector(".mobile-menu-button");
+  const isOpen = menu.classList.toggle("mobile-nav-open");
+
+  button.setAttribute("aria-expanded", String(isOpen));
+  button.setAttribute(
+    "aria-label",
+    isOpen ? "Close navigation menu" : "Open navigation menu"
+  );
+}
+</script>
+
+</body>
+</html>
+```

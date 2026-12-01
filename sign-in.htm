@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign In | Musician Connect</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <nav class="w3-bar site-nav" aria-label="Main navigation">
+
+    <a href="index.htm" class="w3-bar-item w3-button brand">
+      <img src="images/musician-connect-logo-transparent.png" alt="Musician Connect logo" class="brand-logo">
+      <span class="brand-name">Musician <span>Connect</span></span>
+    </a>
+
+    <div class="desktop-nav w3-right">
+      <a href="index.htm" class="w3-bar-item w3-button nav-link">Home</a>
+      <a href="find-musicians.htm" class="w3-bar-item w3-button nav-link">Find Musicians</a>
+      <a href="opportunities.htm" class="w3-bar-item w3-button nav-link">Opportunities</a>
+      <a href="about.htm" class="w3-bar-item w3-button nav-link">About</a>
+      <a href="contact.htm" class="w3-bar-item w3-button nav-link">Contact</a>
+      <a href="sign-in.htm" class="w3-bar-item w3-button nav-link current-page sign-in-button">Sign In</a>
+    </div>
+
+    <button class="w3-button mobile-menu-button w3-right"
+      onclick="toggleMobileMenu()"
+      aria-label="Open navigation menu"
+      aria-expanded="false">
+      <i class="fa fa-bars"></i>
+    </button>
+
+  </nav>
+
+  <div id="mobile-navigation" class="mobile-nav">
+    <a href="index.htm">Home</a>
+    <a href="find-musicians.htm">Find Musicians</a>
+    <a href="opportunities.htm">Opportunities</a>
+    <a href="about.htm">About</a>
+    <a href="contact.htm">Contact</a>
+    <a href="sign-in.htm">Sign In</a>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="w3-container">
+    <h1>Create Your Musician Profile</h1>
+    <p>Sign in or create a profile to connect with musicians</p>
+  </div>
+</section>
+
+<main class="signin-page">
+  <div class="w3-content signin-container">
+
+    
+
+    <form class="signin-form" action="#" method="post">
+
+      <h3>Account Information</h3>
+
+      <label for="full-name">Full Name</label>
+      <input
+        class="w3-input w3-border"
+        type="text"
+        id="full-name"
+        name="full-name"
+        placeholder="Enter your full name"
+        required>
+
+      <label for="email">Email Address</label>
+      <input
+        class="w3-input w3-border"
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Enter your email"
+        required>
+        
+<label for="phone">Phone Number</label>
+<input
+  class="w3-input w3-border"
+  type="tel"
+  id="phone"
+  name="phone"
+  placeholder="Enter your phone number"
+  required>
+
+
+   <label for="password">Password</label>
+      <input
+        class="w3-input w3-border"
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Create a password"
+        required>
+
+      <label for="location">Location</label>
+      <input
+        class="w3-input w3-border"
+        type="text"
+        id="location"
+        name="location"
+        placeholder="City, State"
+        required>
+
+      <h3 class="form-section-heading">Musician Profile</h3>
+
+      <label for="instrument">Instrument</label>
+      <select class="w3-select w3-border" id="instrument" name="instrument" required>
+        <option value="" disabled selected>Select your instrument</option>
+        <option value="drums">Drums</option>
+        <option value="guitar">Guitar</option>
+        <option value="bass">Bass</option>
+        <option value="piano">Piano / Keys</option>
+        <option value="vocals">Vocals</option>
+        <option value="saxophone">Saxophone</option>
+        <option value="trumpet">Trumpet</option>
+        <option value="other">Jack of All Trades</option>
+        <option value="other">Other</option>
+
+
+      </select>
+
+      <label for="experience">Experience Level</label>
+      <select class="w3-select w3-border" id="experience" name="experience" required>
+        <option value="" disabled selected>Select your experience level</option>
+        <option value="beginner">Beginner</option>
+        <option value="intermediate">Intermediate</option>
+        <option value="advanced">Advanced</option>
+        <option value="professional">Professional</option>
+      </select>
+
+      <label for="music-type">Type of Music</label>
+      <input
+        class="w3-input w3-border"
+        type="text"
+        id="music-type"
+        name="music-type"
+        placeholder="Example: Gospel, Jazz, R&B, Rock">
+
+      <label for="bio">About You</label>
+      <textarea
+        class="w3-input w3-border"
+        id="bio"
+        name="bio"
+        rows="5"
+        placeholder=" Tell musicians your music background..."></textarea>
+
+      <button type="submit" class="w3-button create-profile-button w3-round">
+        Create Profile
+      </button>
+
+
+    </form>
+
+    <div class="existing-account">
+      <h3>Already Have an Account?</h3>
+      <p>Use the sign-in form below to demonstrate how returning musicians could access their profile.</p>
+
+      <form class="login-form" action="#" method="post">
+
+        <label for="login-email">Email Address</label>
+        <input
+          class="w3-input w3-border"
+          type="email"
+          id="login-email"
+          name="login-email"
+          placeholder="Enter your email"
+          required>
+
+        <label for="login-password">Password</label>
+        <input
+          class="w3-input w3-border"
+          type="password"
+          id="login-password"
+          name="login-password"
+          placeholder="Enter your password"
+          required>
+
+        <button type="submit" class="w3-button login-button w3-round">
+          Sign In
+        </button>
+
+      </form>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="w3-container w3-padding-32">
+    <div class="w3-row-padding">
+      <div class="w3-half footer-brand-column">
+        <div class="footer-brand">
+          <img src="images/musician-connect-logo-transparent.png" alt="" class="footer-logo">
+          <span>Musician Connect</span>
+        </div>
+        <p class="footer-slogan">Connect Through Music. Grow Through Community.</p>
+        <p class="footer-description">Bringing musicians together to discover opportunities, collaborate, and grow.</p>
+      </div>
+
+      <div class="w3-quarter">
+        <h2 class="footer-heading">Quick Links</h2>
+        <ul class="footer-links">
+          <li><a href="index.htm">Home</a></li>
+          <li><a href="find-musicians.htm">Find Musicians</a></li>
+          <li><a href="opportunities.htm">Opportunities</a></li>
+          <li><a href="about.htm">About Us</a></li>
+        </ul>
+      </div>
+
+      <div class="w3-quarter">
+        <h2 class="footer-heading">Connect</h2>
+        <ul class="footer-links">
+          <li><a href="contact.htm">Contact Us</a></li>
+          <li><a href="sign-in.htm">Sign In</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Musician Connect. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleMobileMenu() {
+  const menu = document.getElementById("mobile-navigation");
+  const button = document.querySelector(".mobile-menu-button");
+  const isOpen = menu.classList.toggle("mobile-nav-open");
+
+  button.setAttribute("aria-expanded", String(isOpen));
+  button.setAttribute(
+    "aria-label",
+    isOpen ? "Close navigation menu" : "Open navigation menu"
+  );
+}
+</script>
+
+</body>
+</html>
