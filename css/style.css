@@ -188,6 +188,7 @@ select:focus-visible {
   background-size: cover;
   background-position: center 35%;
   animation: heroSlide 15s infinite;
+  animation-fill-mode: both;
 }
 
 .slide-one {
@@ -464,7 +465,7 @@ select:focus-visible {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 25%;
+  object-position: center 35%;
 }
 
 .profile-information {
@@ -1095,5 +1096,239 @@ select:focus-visible {
 
   .signin-intro h2 {
     font-size: 27px;
+  }
+}
+
+.profile-hero {
+  background: var(--navy);
+  color: var(--white);
+  text-align: center;
+  padding: 55px 20px 60px;
+}
+
+.profile-hero-content {
+  max-width: 900px;
+}
+
+.large-profile-photo {
+  width: 190px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid var(--dark-gold);
+  margin-bottom: 20px;
+}
+
+.profile-hero h1 {
+  font-size: 42px;
+  margin: 0 0 8px;
+  font-weight: bold;
+}
+
+.profile-instrument-title {
+  color: #C49A2C;
+  font-size: 22px;
+  font-weight: bold;
+  margin: 0 0 8px;
+}
+
+.profile-location {
+  color: #E5E7EB;
+  margin: 0 0 15px;
+}
+
+.profile-socials {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0 25px;
+}
+
+.profile-socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 2px solid var(--white);
+  border-radius: 50%;
+  color: var(--white);
+  font-size: 20px;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.profile-socials a:hover {
+  background: var(--dark-gold);
+  border-color: var(--dark-gold);
+  color: var(--white);
+}
+
+.profile-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.profile-connect-button {
+  background: var(--dark-gold) !important;
+  color: var(--white) !important;
+  font-weight: bold;
+}
+
+.profile-connect-button:hover {
+  background: #8C6800 !important;
+}
+
+.profile-message-button {
+  background: transparent !important;
+  color: var(--white) !important;
+  border: 2px solid var(--white);
+  font-weight: bold;
+}
+
+.profile-message-button:hover {
+  background: var(--white) !important;
+  color: var(--navy) !important;
+}
+
+.profile-about,
+.profile-information {
+  background: var(--white);
+  padding: 60px 20px;
+}
+
+.profile-information {
+  background: var(--light-gray);
+}
+
+.profile-container {
+  max-width: 900px;
+}
+
+.profile-eyebrow {
+  color: var(--dark-gold);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin: 0 0 8px;
+}
+
+.profile-about h2,
+.profile-information h2,
+.performance-showcase h2,
+.profile-accomplishments h2 {
+  color: var(--navy);
+  font-size: 32px;
+  margin: 0 0 20px;
+}
+
+.profile-about p {
+  color: var(--charcoal);
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.musical-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.musical-info-item {
+  background: var(--white);
+  padding: 20px;
+  border-left: 4px solid var(--dark-gold);
+}
+
+.musical-info-item h3 {
+  color: var(--navy);
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+.musical-info-item p {
+  color: var(--charcoal);
+  margin: 0;
+}
+
+.performance-showcase {
+  background: var(--white);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.showcase-description {
+  color: var(--charcoal);
+  max-width: 650px;
+  margin: 0 auto 35px;
+  line-height: 1.6;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.video-item {
+  background: var(--light-gray);
+  padding: 15px;
+  text-align: left;
+}
+
+.video-item video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+  background: #000;
+}
+
+.video-item h3 {
+  color: var(--navy);
+  margin: 15px 0 5px;
+}
+
+.profile-accomplishments {
+  background: var(--light-gray);
+  padding: 60px 20px 80px;
+}
+
+.accomplishment-list {
+  border-left: 4px solid var(--dark-gold);
+  padding-left: 25px;
+}
+
+.accomplishment-item {
+  margin-bottom: 25px;
+}
+
+.accomplishment-item:last-child {
+  margin-bottom: 0;
+}
+
+.accomplishment-item h3 {
+  color: var(--navy);
+  font-size: 21px;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .profile-hero h1 {
+    font-size: 34px;
+  }
+
+  .musical-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-actions {
+    flex-direction: column;
+    max-width: 250px;
+    margin: auto;
   }
 }
